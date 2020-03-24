@@ -3,13 +3,13 @@
 As an asynchronous consensus protocol we postulate following performance advantages over synchronous protocols:
 
 * Lower latency
-  * Block creation can be started in the moment they arive
+  * Block creation can be started in the moment they arrive
   * The creation of the next block can be started in the moment the previous block has been completed
 * Higher latency
   * No artificial block creation frequency
   * Blocks can be created in bursts as fast as the network allows
 
-To gather evidence for the correctness of these assumptions we set up practical tests which we describe in the following
+To gather evidence for the correctness of these assumptions we set up practical tests we describe in the following sections.
 
 # Test Setup
 
@@ -23,7 +23,7 @@ To gather evidence for the correctness of these assumptions we set up practical 
 
 ### Test 1 - Single Transactions
 
-* Send a single transactions spaced out at a random time between 1-10s
+* Send a single transactions, one at a time, spaced out at a random time distance between 1-10s
 * Measure the time between transaction submission and inclusion in a block
 * Continue measurements for at least 5 minutes, logging the results to a file for statistical analysis
 
