@@ -64,6 +64,13 @@ Setup instructions: https://github.com/lab10-coop/tau1/
 
 First testnet using the Honey Badger BFT consensus algorithm.
 
+The integration of Honey Badger BFT with ethereum requires two steps:
+
+* Integrate the Honey Badger BFT implementation with an Ethereum Client
+  * The integration approach with OpenEthereum is described [in this document](https://github.com/artis-eco/wiki/wiki/Integrating-Honey-Badger-BFT-into-the-OpenEthereum-Client)
+* Manage Honey Badger BFT epoch changes on-chain in contracts
+  * The integration approach with POSDAO contracts is described [in this document](https://github.com/artis-eco/wiki/wiki/Integrating-Honey-Badger-BFT-with-Ethereum-POSDAO-Contracts)
+
 Public RPC node: 185.244.194.54:8545
 
 # governance Dapps
