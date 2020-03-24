@@ -30,7 +30,7 @@ To gather evidence for the correctness of these assumptions we set up practical 
 ### Test 2 - Single Transaction under Baseline Load
 
 * Send a baseline of 10 tx/s to simulate constant load
-* Otherwise the same as described in Test 1 above
+* On top of that load do the same as described in Test 1 above
 
 ## Throughput
 
