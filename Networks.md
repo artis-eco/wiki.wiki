@@ -65,3 +65,28 @@ Setup instructions: https://github.com/lab10-coop/tau1/
 First testnet using the Honey Badger BFT consensus algorithm.
 
 Public RPC node: 185.244.194.54:8545
+
+# governance Dapps
+
+keys-generation: https://ceremony.artis.network/
+
+validators: https://trustnodes.artis.network/
+
+voting: https://voting.artis.network/
+
+# governance contracts
+
+source code: https://code.lab10.io/graz/04-artis/poa/poa-network-consensus-contracts
+
+addresses: https://code.lab10.io/graz/04-artis/poa/poa-chain-spec/blob/tau1/contracts.json
+infrastructure contracts
+
+    ERC-820: 0x820b586C8C28125366C998641B09DCbE7d4cBF06 (default)
+    ANS (ENS) registry: 0x9E3379629E84660d50EC24D9622396eea0F19ee8
+    ANS (ENS) resolver: 0x8e6B42E6c862DAC39607f35147C4cAc96851489b
+
+# SWARM
+
+network_id: 0x03C401 (tau1)
+
+bootnode: enode://b3f9c29860ae4a889d48bb9f5dade4229f31eebbea807eb05aa0bb4d4565df9cce01e780c91e84822813e05d495aee769d30209835ad144df217f0a5f0dc6ef9@94.130.160.203:30399
