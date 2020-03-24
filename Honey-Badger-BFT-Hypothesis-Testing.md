@@ -25,6 +25,7 @@ To gather evidence for the correctness of these assumptions we set up practical 
 
 * Send a single transactions spaced out at a random time between 1-10s
 * Measure the time between transaction submission and inclusion in a block
+* Continue measurements for at least 5 minutes, logging the results to a file for statistical analysis
 
 ### Test 2 - Single Transaction under Baseline Load
 
