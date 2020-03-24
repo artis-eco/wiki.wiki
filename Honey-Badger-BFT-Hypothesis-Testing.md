@@ -43,4 +43,4 @@ To gather evidence for the correctness of these assumptions we set up practical 
 
 ### Test 2 - Multiple RPC Nodes
 
-* Same as for Test 1, but run 7 separate test processes, each sending 70 tx/s to a different RPC server
+* Same as for Test 1, but send 70 tx/s to each of the 7 RPC servers, for a total of 490 tx/s
