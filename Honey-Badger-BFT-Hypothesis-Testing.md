@@ -32,7 +32,7 @@ To gather evidence for the correctness of these assumptions we set up practical 
 * Send a baseline of 10 tx/s to simulate constant load
 * Otherwise the same as described in Test 1 above
 
-## Througput
+## Throughput
 
 ### Test 1 - Single RPC Node
 
