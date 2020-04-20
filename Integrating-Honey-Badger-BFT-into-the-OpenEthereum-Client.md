@@ -38,7 +38,7 @@ Similar to any creative profession programming requires a myriad of iterations t
 
 One key metric is Turnaround Time - the time it takes from changing a line of code to seeing the result of the change. Let us take a look at Turnaround Times with the Parity code base.
 
-Measured in the best-case scenario of a fast desktop(Intel 9900K at 5GHz CPU, M2 SSD), apply appropriate multipliers for your development environment.
+Measured in the best-case scenario of a fast desktop(Intel 9900K at 5GHz CPU, M2 SSD), apply appropriate multipliers for your development environment.https://github.com/artis-eco/openethereum
 Measurements relate to a single line change to a source file in the "ethcore" crate:
 
 * "cargo build" in the base parity-ethereum folder
@@ -103,7 +103,7 @@ We need to generate:
 * Parity validator node configs
 * Chain spec
 
-For the Parity integration there is a command line tool available in the parity fork at https://github.com/lab10-coop/parity-ethereum/tree/df-synckeygen-contract/ethcore/engines/hbbft/hbbft_config_generator.
+For the Parity integration there is a command line tool available in the parity fork at https://github.com/artis-eco/openethereum/tree/df-synckeygen-contract/ethcore/engines/hbbft/hbbft_config_generator.
 
 This tool generates node configs and a JSON file for initializing the Genesis Block with HBBFT key generation data for the initial validator set.
 
