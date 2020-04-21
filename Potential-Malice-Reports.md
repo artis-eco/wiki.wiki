@@ -2,7 +2,9 @@
 ## Known by all Validators Contributing to a Block
 
 Can be reported via a system call - implicit 2/3 majority report.
+All contributing validators have all contributions in the same order and form.
 
+This allows them to determine:
 * Validators who did not make it into the contribution set
 * Validator sent malformed transactions
 * Validator sent repeating random number
