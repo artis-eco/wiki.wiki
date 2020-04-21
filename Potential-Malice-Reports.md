@@ -4,15 +4,18 @@
 Can be reported via a system call - implicit 2/3 majority report.
 
 * Validators who did not make it into the contribution set
+* Validator sent malformed transactions
+* Validator sent repeating random number
+* Validator sent no transactions
 
 ## Known only by individual validators
 
 Has to be reported by validators individually, threshold to be defined (1/3 or higher).
 
-* Could not connect to validator
-* Received malformed messages from validator
-* Random number repeats
-* Empty transaction set
+* Could not directly connect to potential pending validator
+* Validator sent malformed transactions
+* Validator sent repeating random number
+* Validator sent no transactions
 
 # Malice Report before Pending Validator Set Commit
 
@@ -27,4 +30,4 @@ Data in on-chain for everybody to see.
 
 Has to be reported by validators individually, threshold to be defined (1/3 or higher).
 
-* Cannot directly connect to potential pending validator
+* Could not directly connect to potential pending validator
