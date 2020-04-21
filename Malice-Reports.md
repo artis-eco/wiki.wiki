@@ -16,11 +16,12 @@ Has to be reported by validators individually, threshold to be defined (1/3 or h
 
 # Malice Report before Pending Validator Set Commit
 
-## Known by all Validators Contributing to a Block
+## Known by all Validators
 
-Data on-chain.
+Data in on-chain for everybody to see.
 
-* Potential pending validator failed to commit parts/acks to KeygenHistory
+* Potential pending validator failed to commit parts/acks to the KeygenHistory contract
+* Potential pending validator wrote garbage to the KeyGenHistory contract
 
 ## Known only by individual validators
 
