@@ -19,3 +19,7 @@ Branch to add the feature to send and receive consensus messages to/from specifi
 ## [df-on-transactions-imported](https://github.com/artis-eco/openethereum/tree/df-on-transactions-imported)
 
 Notifies engines when new transactions have been imported.
+
+## [df-transaction-hash-trait](https://github.com/artis-eco/openethereum/tree/df-transaction-hash-trait)
+
+Implements the `Hash` trait for UnverifiedTransaction
