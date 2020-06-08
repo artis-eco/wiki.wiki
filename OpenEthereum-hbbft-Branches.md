@@ -6,11 +6,11 @@ Main integration branch for the OpenEthereum hbbft consensus engine.
 
 ## [df-engine-get-transactions](https://github.com/artis-eco/openethereum/tree/df-engine-get-transactions)
 
-Branch implementing the ability to query the transaction queue from consensus engines.
+Branch implementing the ability to query the transaction queue in consensus engines.
 
 ## [df-create-block-at](https://github.com/artis-eco/openethereum/tree/df-create-block-at)
 
-Branch to create a new (unsealed) block at a specific block # and with a specific set of transactions
+Branch to create a new (unsealed) block at a specific block number and with a specific set of transactions.
 
 ## [df-targeted-consensus-messages](https://github.com/artis-eco/openethereum/tree/df-targeted-consensus-messages)
 
