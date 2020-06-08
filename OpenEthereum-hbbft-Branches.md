@@ -1,4 +1,4 @@
-The hbbft consensus engine requires a number of features to be added to the OpenEthereum code base. If deliverable independent from the hbbft engine implementation those changes are maintained in separate branches and rebased with the OpenEthereum master branch for subsequent contribution.
+The hbbft consensus engine requires a series of features to be added to the OpenEthereum code base. If deliverable independent from the hbbft engine implementation those changes are maintained in separate branches and rebased with the OpenEthereum master branch for subsequent contribution.
 
 ## [df-hbbft-engine](https://github.com/artis-eco/openethereum/tree/df-hbbft-engine)
 
