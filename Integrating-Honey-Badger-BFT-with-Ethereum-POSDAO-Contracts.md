@@ -107,6 +107,24 @@ Expected side-effects:
 * The Honey Badger BFT OpenEthereum [Test Network setup and testing](https://github.com/lab10-coop/honey-badger-testing) repository
 * The ARTIS [Honey Badger BFT test network](https://github.com/artis-eco/hbbft1)
 
+# The "Validator Set" Contract
+
+The interface for Validator Set management can possibly stay identical between the AURA and HBBFT implementation. We describe its operation and interaction with the HBBFT engine in this section.
+
+An example implementation of the Validator Set interface is available in the OpenEthereum repository at "ethcore/res/validator_contract.sol"
+
+A stripped down and modified version of that contract could be used for HBBFT, incombination with the HBBFT Keygen contract which is a required dependency of the OpenEthereum HBBFT engine.
+
+A key difference to the Aura implementation is the requirement for a "pending" validator set, switching to the new validator set needs to be deferred to the call to "finalizeChange()".
+
+Base operation of HBBFT epoch change using the ValidatorSet contract:
+* Call to "setValidators()" (in production the the POSDAO contracts will make that call)
+  * Stores the validators in a "pending validators" list
+  * Emits the "emitInitiateChange()" event
+* HBBFT client listens to the "emitInitiateChange()"
+  * Initiates KeyGen phase
+* HBBFT client calls "finalizeChange()" when KeyGen is finished
+
 # Relevant Documents
 
 * [Parity + hbbft](https://hackmd.io/_Gg__CJCRleryPv8yxC8DA)
